@@ -1,0 +1,19 @@
+# Render.com 무료 웹 서비스 설정 (GitHub 저장소 연결 → Blueprint 로 배포)
+# 키는 여기 적지 말고 Render 대시보드 Environment 에서 넣는다 (sync: false).
+services:
+  - type: web
+    name: pickpick-sale-radar
+    runtime: python
+    plan: free
+    buildCommand: "echo 설치할 패키지 없음"
+    startCommand: "python webapp/server.py"
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: NAVER_HUB_ID
+        sync: false
+      - key: NAVER_HUB_SECRET
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

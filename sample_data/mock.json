@@ -1,0 +1,41 @@
+{
+  "_설명": "파이프라인 시험용 가짜 데이터. 판매처·가격·검색지수 모두 실제 값 아님.",
+  "trends": [
+    {"keyword": "바시티 자켓", "category": "50000000", "periods": [], "series": [22, 25, 24, 27, 31, 58]},
+    {"keyword": "어그 부츠", "category": "50000001", "periods": [], "series": [18, 20, 26, 30, 35, 61]},
+    {"keyword": "니트 집업", "category": "50000000", "periods": [], "series": [30, 33, 35, 38, 41, 63]},
+    {"keyword": "발라클라바", "category": "50000001", "periods": [], "series": [5, 6, 8, 9, 11, 19]},
+    {"keyword": "카고 팬츠", "category": "50000000", "periods": [], "series": [60, 58, 55, 54, 52, 50]}
+  ],
+  "offers": {
+    "바시티 자켓": [
+      {"title": "샘플 오버핏 울 바시티 자켓 네이비", "price": 59900, "mall": "샘플몰A", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 레터링 바시티 점퍼", "price": 64000, "mall": "샘플몰B", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 빈티지 스타디움 자켓", "price": 72800, "mall": "샘플몰C", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 레더 슬리브 바시티", "price": 98000, "mall": "샘플몰D", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 바시티 자켓 키즈", "price": 15000, "mall": "샘플몰E", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 프리미엄 울 바시티", "price": 129000, "mall": "샘플몰F", "brand": "", "link": "", "image": ""}
+    ],
+    "어그 부츠": [
+      {"title": "샘플 양털 숏 부츠 체스트넛", "price": 45900, "mall": "샘플몰B", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 미니 플랫폼 어그", "price": 52000, "mall": "샘플몰A", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 클래식 울트라 미니", "price": 89000, "mall": "샘플몰G", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 무스탕 퍼 부츠", "price": 61000, "mall": "샘플몰C", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 털 슬리퍼 부츠", "price": 33000, "mall": "샘플몰E", "brand": "", "link": "", "image": ""}
+    ],
+    "니트 집업": [
+      {"title": "샘플 하프 집업 니트 오트밀", "price": 32900, "mall": "샘플몰C", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 램스울 풀집업 가디건", "price": 39000, "mall": "샘플몰A", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 케이블 니트 집업", "price": 45800, "mall": "샘플몰D", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 오버핏 니트 짚업", "price": 54000, "mall": "샘플몰B", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 캐시미어 블렌드 집업", "price": 89000, "mall": "샘플몰F", "brand": "", "link": "", "image": ""}
+    ],
+    "발라클라바": [
+      {"title": "샘플 니트 발라클라바 아이보리", "price": 12900, "mall": "샘플몰E", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 바라클라바 비니 넥워머", "price": 15800, "mall": "샘플몰A", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 골지 발라클라바", "price": 19000, "mall": "샘플몰C", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 울 발라클라바", "price": 29000, "mall": "샘플몰G", "brand": "", "link": "", "image": ""},
+      {"title": "샘플 퍼 발라클라바", "price": 24000, "mall": "샘플몰B", "brand": "", "link": "", "image": ""}
+    ]
+  }
+}

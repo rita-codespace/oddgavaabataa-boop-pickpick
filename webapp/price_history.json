@@ -1,0 +1,90 @@
+{
+ "어그 부츠": [
+  {
+   "checked_at": "2026-10-18 15:36",
+   "lowest": 278000,
+   "picks": [
+    {
+     "mall": "무신사",
+     "title": "UGG 클래식 미니 II 체스넛",
+     "price": 278000,
+     "regular": null,
+     "link": "https://www.musinsa.com/products/5437430"
+    },
+    {
+     "mall": "29CM",
+     "title": "UGG 클래식 미니 II 체스넛",
+     "price": 278000,
+     "regular": null,
+     "link": "https://www.29cm.co.kr/products/1670520"
+    }
+   ]
+  }
+ ],
+ "니트 집업": [
+  {
+   "checked_at": "2026-10-18 15:36",
+   "lowest": 49900,
+   "picks": [
+    {
+     "mall": "유니클로(GU)",
+     "title": "GU 청키니트 풀집재킷",
+     "price": 49900,
+     "regular": null,
+     "link": "https://www.uniqlo.com/kr/ko/products/E492860-000/00"
+    },
+    {
+     "mall": "무신사",
+     "title": "나인제트 크롭 니트 오픈 집업",
+     "price": 84900,
+     "regular": 94000,
+     "link": "https://www.musinsa.com/products/5524988"
+    }
+   ]
+  }
+ ],
+ "레더 자켓": [
+  {
+   "checked_at": "2026-10-18 15:36",
+   "lowest": 129900,
+   "picks": [
+    {
+     "mall": "자라",
+     "title": "페이크 레더 바이커 재킷",
+     "price": 129900,
+     "regular": null,
+     "link": "https://www.zara.com/kr/ko/페이크-레더-점퍼-p04391892.html"
+    },
+    {
+     "mall": "무신사",
+     "title": "프로젝트 웨이브 무드 레더 점퍼",
+     "price": 151200,
+     "regular": 168000,
+     "link": "https://www.musinsa.com/products/6068944"
+    }
+   ]
+  }
+ ],
+ "바시티 자켓": [
+  {
+   "checked_at": "2026-10-18 15:36",
+   "lowest": 49000,
+   "picks": [
+    {
+     "mall": "무신사",
+     "title": "테이크이지 라쿠 베이스볼 오버자켓 네이비",
+     "price": 49000,
+     "regular": 119000,
+     "link": "https://www.musinsa.com/products/2093817"
+    },
+    {
+     "mall": "자라",
+     "title": "패치 디테일 페이크 스웨이드 봄버 재킷",
+     "price": 109900,
+     "regular": null,
+     "link": "https://www.zara.com/kr/ko/페이크-스웨이드-패치-봄버-재킷-p06318401.html"
+    }
+   ]
+  }
+ ]
+}

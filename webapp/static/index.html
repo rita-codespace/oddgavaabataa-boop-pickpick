@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StylePick · 픽픽</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<div class="app">
+  <!-- 왼쪽 메뉴 -->
+  <aside class="side">
+    <div class="logo"><span class="script">StylePick</span><svg class="star" viewBox="0 0 24 24"><path d="M12 2l2.6 6.9 7.4.3-5.8 4.6 2 7.2L12 16.9 5.8 21l2-7.2L2 9.2l7.4-.3z"/></svg>
+      <small>Find. Compare. Style.</small></div>
+    <nav class="nav" id="nav">
+      <button data-v="trend" class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>트렌드 찾기</button>
+      <button data-v="compare" disabled><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></svg>가격 비교</button>
+      <button data-v="copy" disabled><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg>문구 검토</button>
+      <button data-v="cards" disabled><svg viewBox="0 0 24 24"><rect x="4" y="3" width="13" height="16" rx="2"/><path d="M8 21h11a1 1 0 0 0 1-1V7"/></svg>카드 만들기</button>
+    </nav>
+    <div class="sticker"><span>Good<br>Style,<br>Better<br>Price ♡</span></div>
+    <div class="side-foot">픽픽 · 어드가바 · 알탄<br>한양대 디지털마케팅전략<br><span class="credit">이미지: 픽픽 팀 StylePick 목업에서 발췌 · 실제 판매 상품 사진 아님</span></div>
+  </aside>
+
+  <div class="main">
+    <!-- 위쪽 조건 바 -->
+    <header class="top">
+      <div class="search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <div class="filters">
+          <div class="fg"><span>연령</span><div class="chips" id="ages"></div></div>
+          <div class="fg"><span>성별</span><div class="chips" id="gender">
+            <button data-v="" class="chip on">전체</button><button data-v="f" class="chip">여성</button><button data-v="m" class="chip">남성</button></div></div>
+          <div class="fg"><span>아이템</span><div class="chips" id="top">
+            <button data-v="3" class="chip">3</button><button data-v="4" class="chip on">4</button><button data-v="5" class="chip">5</button></div></div>
+          <div class="fg" id="aiFg"><span>AI 새 아이템</span><div class="chips" id="disc">
+            <button data-v="1" class="chip on">찾기</button><button data-v="0" class="chip">끄기</button></div></div>
+        </div>
+        <button class="go" id="go">이번 주 트렌드 찾기</button>
+      </div>
+      <div id="mode" class="mode">연결 중…</div>
+    </header>
+
+    <!-- 트렌드 + 가격 비교 -->
+    <section class="view" id="v-trend">
+      <div class="work">
+        <div class="col-outfit">
+          <h1 class="marker">This Week's<br><em>Pick</em></h1>
+          <p class="desc" id="trendMeta">네이버 쇼핑인사이트에서 20대 검색이 <b>빠르게 늘어난</b> 아이템을 찾아요.</p>
+          <div class="grid" id="trends"></div>
+        </div>
+
+        <div class="col-hero" id="hero">
+          <div class="hero-empty">
+            <p class="marker big">Build Your<br><em>Perfect Outfit</em></p>
+            <p class="desc">위에서 조건을 고르고 <b>이번 주 트렌드 찾기</b>를 눌러 주세요.<br>숫자는 데이터와 사람이, 문장은 AI가 씁니다.</p>
+          </div>
+        </div>
+
+        <div class="col-compare" id="compare">
+          <div class="torn"><h2 class="marker">Style<br>Compare</h2></div>
+          <div class="cmp-body" id="cmpBody"><p class="desc pad">아이템을 고르면 판매처별 가격을 비교해요.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 문구 검토 -->
+    <section class="view hidden" id="v-copy">
+      <div class="page">
+        <h1 class="marker">Check the <em>Copy</em></h1>
+        <p class="desc" id="copyMeta"></p>
+        <div id="copyForm"></div>
+        <div class="problems hidden" id="copyProblems"></div>
+      </div>
+    </section>
+
+    <!-- 카드 -->
+    <section class="view hidden" id="v-cards">
+      <div class="page">
+        <h1 class="marker">Your <em>Carousel</em></h1>
+        <p class="desc" id="zipNote">카드 (1080×1350, 아이템 수 + 3장). PNG는 이 브라우저에서 만들어요.</p>
+        <div class="slides" id="slides"></div>
+        <div class="cap-head"><h3 class="marker">Caption</h3><button class="ghost" id="capCopy">복사</button></div>
+        <textarea id="caption" rows="14" readonly></textarea>
+        <p class="desc small">게시 전 마지막 확인: 카드의 가격이 판매처 페이지와 같은지 한 번 더 보세요.</p>
+      </div>
+    </section>
+
+    <!-- 아래 바 -->
+    <footer class="bottom">
+      <div class="feats">
+        <div><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>검색 증가 데이터<br><small>네이버 쇼핑인사이트</small></span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M8.5 12l2.5 2.5 4.5-5"/></svg><span>사람이 확인한 가격<br><small>확인 시각을 카드에 표시</small></span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M6 3h12l3 6-9 12L3 9z M3 9h18 M9 3l3 18 3-18"/></svg><span>AI는 문장만<br><small>숫자는 쓰지 않아요</small></span></div>
+      </div>
+      <div class="cta"><span id="readyMsg"></span><button class="red" id="next" disabled>문구 만들기 →</button></div>
+    </footer>
+  </div>
+</div>
+<div class="toast hidden" id="toast"></div>
+<script src="/vendor/jszip.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

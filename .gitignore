@@ -1,0 +1,8 @@
+.env
+__pycache__/
+output/*/html/
+
+# 웹앱 실행 결과 (서버마다 다름)
+output/web/
+logs/web_log.csv
+node_modules/
